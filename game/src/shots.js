@@ -10,7 +10,7 @@ export function applyShot(name) {
     S.drawerOpen = true; S.hasKey = true; S.cabinetOpen = true; S.hasOil = true;
     S.lampFilled = true; S.lampLit = true;
     S.items = ['matches', 'logbook', 'key'];
-    S.marnieX = 460; S.line = LINES.lit;
+    S.marnieX = 460; S.hover = 'clock'; S.line = LINES.lit;
   } else {
     S.marnieX = 460; S.hover = 'lamp';
   }

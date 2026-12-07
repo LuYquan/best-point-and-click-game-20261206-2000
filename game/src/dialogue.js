@@ -14,6 +14,12 @@ export const LINES = {
   cabinetEmpty: "Marnie: Nothing left in here but cobwebs and an old wick.",
   lampLitAgain: "Marnie: She burns bright. The ship will see us now.",
   logbook: "Marnie: The logbook says the last keeper lit the lamp every night, storm or no storm.",
+  windowLook: "Marnie: The ship's still out there, fighting the storm — we have to light the lamp.",
+  pictureLook: "Marnie: The old lighthouse, before the cottage was built. Barnaby painted it himself.",
+  booksLook: "Barnaby: Every keeper's log since 1892. The sea writes its own history here.",
+  clockLook: "Marnie: Ten minutes to midnight. The tide turns soon — and so must the lamp.",
+  woodLook: "Marnie: Firewood for the stove. The lamp needs oil, not wood — pity.",
+  catLook: "Marnie: That's Salty, the cottage cat. She sleeps through every storm.",
 };
 export function barnabyLine() {
   const n = step();
